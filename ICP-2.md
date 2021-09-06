@@ -1,17 +1,17 @@
-See writeup for ICP 2 below. [Here's a link to the repo folder as well.](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2)
+This is the writeup for ICP 2. [Here's a link to the repo folder as well.](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2)
 
 # Part 1
 
 The files for this task [can be found here.](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2/part-1) I created a webpage using only HTML and CSS. I made sure my page had all of the elements required by the lesson plan:
 
-[x] Paragraphs (in the Cat Facts section)
-[x] Headings (at every section)
-[x] ULs (in UMKC Background section)
-[x] OLs (in Things I Will Never Do section)
-[x] Div and Span elements (throughout)
-[x] Block and Inline elements (throughout)
-[x] Clickable images that open in full size (Rick Astley)
-[x] A video with controls (chill vibes)
+- [x] Paragraphs (in the Cat Facts section)
+- [x] Headings (at every section)
+- [x] ULs (in UMKC Background section)
+- [x] OLs (in Things I Will Never Do section)
+- [x] Div and Span elements (throughout)
+- [x] Block and Inline elements (throughout)
+- [x] Clickable images that open in full size (Rick Astley)
+- [x] A video with controls (chill vibes)
 
 I also added elements to the page that were not required by the assignment. The page has consistent styling that is easy on the eyes including custom fonts, colors, and spacing/formatting. I also included a footer and defined all of the customizations in a separate CSS file.
 
@@ -26,9 +26,9 @@ I also added elements to the page that were not required by the assignment. The 
 
 The files for this task [can be found here.](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2/part-2) I added a few features to an existing HTML page, including:
 
-[x] Clickable notifications icon
-[x] Clickable profile icon
-[x] Recent/frequent websites section below the search bar
+- [x] Clickable notifications icon
+- [x] Clickable profile icon
+- [x] Recent/frequent websites section below the search bar
 
 ## Screenshot
 
