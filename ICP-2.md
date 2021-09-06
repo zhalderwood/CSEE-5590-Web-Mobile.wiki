@@ -40,4 +40,4 @@ The files for this task [can be found here.](https://github.com/zhalderwood/CSEE
 
 ## Screenshot
 
-![yay colors](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2/part-3/screenshots/colors-website.jpg)
+![yay colors](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/blob/main/ICP-2/part-3/screenshots/colors-website.jpg)
