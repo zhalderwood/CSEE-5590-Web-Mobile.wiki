@@ -32,7 +32,7 @@ The files for this task [can be found here.](https://github.com/zhalderwood/CSEE
 
 ## Screenshot
 
-![Website](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2/part-2/screenshots/google-website.jpg)
+![Website](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/tree/main/ICP-2/part-2/screenshots/google_website.jpg)
 
 # Part 3
 
