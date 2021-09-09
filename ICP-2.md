@@ -44,4 +44,4 @@ The files for this task [can be found here.](https://github.com/zhalderwood/CSEE
 
 # Walkthrough video
 
-[Link to video here](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/blob/main/ICP-2/icp-2-walkthrough.mp4)
+[Link to video here](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7cad9d2-e4a1-4c9b-97e6-ad9e01418fed)
