@@ -18,4 +18,4 @@ In the first week's folder, ICP-1, I created a Webstorm project and made a simpl
 
 ![Web page](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/blob/main/ICP-1/web-page-snippet.jpg)
 
-[Link to video walkthrough](https://github.com/zhalderwood/CSEE-5590-Web-Mobile/blob/main/ICP-1/icp-1-walkthrough.mp4)
+[Link to video walkthrough](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d58aa993-405a-4c24-9383-ad9e01417fb7)
